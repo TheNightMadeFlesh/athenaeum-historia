@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2026-12-02",
+    "title": "Frits Holm",
+    "category": "Unusual Lives",
+    "description": "Danish explorer and linguist (1881-1930)",
+    "period_year": 1881,
+    "summary": "Frits Vilhelm Holm (23 July 1881 – 9 March 1930) was a Danish journalist, author, phalerist and explorer. His books usually gave his name as simply Frits Holm or Frits V. Holm, while US newspapers of the time usually misspelled his name as Fritz von Holm, sometimes claiming that he was a member of the European nobility. Holm is best known for his attempt, in 1907, to \"obtain\" the famous Nestorian Stele, an ancient Christian monument of Xi'an, in Northwestern China, and sell it to a Western museum.",
+    "obscurity_index": 65,
+    "metrics": {
+      "pageviews_30_days": 79,
+      "pageview_period": {
+        "start": "2026-11-02",
+        "end": "2026-12-01"
+      },
+      "wikipedia_languages": 5,
+      "incoming_links_capped_at_500": 6
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Frits_Holm",
+    "wikidata_id": "Q3430310",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Frits_Holm_LCCN2014716088.jpg/500px-Frits_Holm_LCCN2014716088.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+]
