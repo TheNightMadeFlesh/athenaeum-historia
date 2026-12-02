@@ -1,24 +1,31 @@
 [
   {
     "date": "2026-12-02",
-    "title": "Gustaf Eneström",
-    "category": "Unexpected Discoveries",
-    "description": "Swedish mathematician (1852-1923)",
-    "period_year": 1852,
-    "summary": "Gustaf Hjalmar Eneström (5 September 1852 – 10 June 1923) was a Swedish mathematician, statistician and historian of mathematics known for introducing the Eneström index, which is used to identify Euler's writings. Most historical scholars refer to the works of Euler by their Eneström index. Eneström received a Bachelor of Science (filosofie kandidat) degree from Uppsala university in 1871, received a position at Uppsala University Library in 1875, and at the National Library of Sweden in 1879. From 1884 to 1914, he was the publisher of the mathematical-historical journal Bibliotheca Mathematica, which he had founded and partially funded with his own means. Concerning the history of mathematics, he was known as critical to Moritz Cantor. With Soichi Kakeya, he is",
-    "obscurity_index": 60,
+    "title": "Justus of Tiberias",
+    "category": "Forgotten Scholars",
+    "description": "Jewish author",
+    "period_year": 35,
+    "period": {
+      "start": 35,
+      "end": 100,
+      "display": "35–100",
+      "century": "1st century"
+    },
+    "summary": "Justus of Tiberias (Tiberias, c. 35 AD – Galilee, c. 100 AD) was a 1st century Jewish author and historiographer. All that we know of his life comes from the Vita which Flavius Josephus apparently wrote in response to the assertions made by Justus in his History of the Jewish War, published around 93/94 or shortly after 100. Justus's works have been lost and they currently survive only in small fragments from other works. After the Great Jewish Revolt (66–70), Justus was the secretary of King Agrippa II and waited until his death to publish his History of this revolt. He is also known as the author of two other writings which disappeared much later.",
+    "curiosity_index": 61,
+    "obscurity_index": 51,
     "metrics": {
-      "pageviews_30_days": 44,
+      "pageviews_30_days": 232,
       "pageview_period": {
         "start": "2026-11-02",
         "end": "2026-12-01"
       },
-      "wikipedia_languages": 13,
-      "incoming_links_capped_at_500": 14
+      "wikipedia_languages": 15,
+      "incoming_links_capped_at_500": 19
     },
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Gustaf_Enestr%C3%B6m",
-    "wikidata_id": "Q1432333",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Gustaf_Hjalmar_Enestr%C3%B6m_SPG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Justus_of_Tiberias",
+    "wikidata_id": "Q1241343",
+    "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "title": "Justus of Tiberias",
+  "category": "Forgotten Scholars",
+  "description": "Jewish author",
+  "period_year": 35,
+  "period": {
+    "start": 35,
+    "end": 100,
+    "display": "35–100",
+    "century": "1st century"
+  },
+  "summary": "Justus of Tiberias (Tiberias, c. 35 AD – Galilee, c. 100 AD) was a 1st century Jewish author and historiographer. All that we know of his life comes from the Vita which Flavius Josephus apparently wrote in response to the assertions made by Justus in his History of the Jewish War, published around 93/94 or shortly after 100. Justus's works have been lost and they currently survive only in small fragments from other works. After the Great Jewish Revolt (66–70), Justus was the secretary of King Agrippa II and waited until his death to publish his History of this revolt. He is also known as the author of two other writings which disappeared much later.",
+  "curiosity_index": 61,
+  "obscurity_index": 51,
+  "metrics": {
+    "pageviews_30_days": 232,
+    "pageview_period": {
+      "start": "2026-11-02",
+      "end": "2026-12-01"
+    },
+    "wikipedia_languages": 15,
+    "incoming_links_capped_at_500": 19
+  },
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Justus_of_Tiberias",
+  "wikidata_id": "Q1241343",
+  "image_url": null,
+  "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+  "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+}
