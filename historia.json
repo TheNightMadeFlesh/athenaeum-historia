@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "title": "Johannes Pharamund Rhumelius",
+  "category": "Esoteric History",
+  "description": "German physician",
+  "period_year": 1597,
+  "summary": "Johannes Pharamond Rhumelius (1597–1661) was a German alchemist and physician, and a contemporary of Jan Baptist van Helmont. He was born in Neumark and died in Nuremberg. He is chiefly notable for his works on alchemical medicine, Opuscula Chemico-Magico-Medica (Noremburgse, 1635), Medicina Spagyrica Tripartita (1648), the Compendium Hermeticum (1635) and the Compendium fortificatorium (1632). His Spagyric Medicine also appeared in German translation as Medicina Spagyrica oder spagyrische Artzneykunst (Frankfurt, 1662), and in a French edition: Médecine spagyrique (1648).",
+  "obscurity_index": 78,
+  "metrics": {
+    "pageviews_30_days": 16,
+    "pageview_period": {
+      "start": "2026-11-02",
+      "end": "2026-12-01"
+    },
+    "wikipedia_languages": 2,
+    "incoming_links_capped_at_500": 2
+  },
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Johannes_Pharamund_Rhumelius",
+  "wikidata_id": "Q15298547",
+  "image_url": null,
+  "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+  "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+}
