@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-02",
-  "title": "Justus of Tiberias",
+  "date": "2026-12-03",
+  "title": "Adalbertus Ranconis de Ericinio",
   "category": "Forgotten Scholars",
-  "description": "Jewish author",
-  "period_year": 35,
+  "description": "Czech theologist (1320–1388)",
+  "period_year": 1320,
   "period": {
-    "start": 35,
-    "end": 100,
-    "display": "35–100",
-    "century": "1st century"
+    "start": 1320,
+    "end": 1388,
+    "display": "1320–1388",
+    "century": "14th century"
   },
-  "summary": "Justus of Tiberias (Tiberias, c. 35 AD – Galilee, c. 100 AD) was a 1st century Jewish author and historiographer. All that we know of his life comes from the Vita which Flavius Josephus apparently wrote in response to the assertions made by Justus in his History of the Jewish War, published around 93/94 or shortly after 100. Justus's works have been lost and they currently survive only in small fragments from other works. After the Great Jewish Revolt (66–70), Justus was the secretary of King Agrippa II and waited until his death to publish his History of this revolt. He is also known as the author of two other writings which disappeared much later.",
-  "curiosity_index": 61,
-  "obscurity_index": 51,
+  "summary": "Adalbertus Ranconis de Ericinio (Czech: Vojtěch Raňkův z Ježova) (c. 1320, Malý Ježov – 15 August 1388, Prague) was a Czech theologian and philosopher. In 1355 he was appointed a rector of the University of Paris. He wrote the Tractatus de communione, a treatise on confession and the offering of the eucharist by laymen. He is also known for introducing the ideas of John Wycliff to Bohemia. In 1378, at the funeral of Charles IV, Holy Roman Emperor, Albertus Ranconis declared the emperor pater patriae of the Kingdom of Bohemia.",
+  "curiosity_index": 60,
+  "obscurity_index": 67,
   "metrics": {
-    "pageviews_30_days": 232,
+    "pageviews_30_days": 33,
     "pageview_period": {
-      "start": "2026-11-02",
-      "end": "2026-12-01"
+      "start": "2026-11-03",
+      "end": "2026-12-02"
     },
-    "wikipedia_languages": 15,
-    "incoming_links_capped_at_500": 19
+    "wikipedia_languages": 6,
+    "incoming_links_capped_at_500": 9
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Justus_of_Tiberias",
-  "wikidata_id": "Q1241343",
-  "image_url": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Adalbertus_Ranconis_de_Ericinio",
+  "wikidata_id": "Q328395",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/VojtechRankuv_vitraz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }

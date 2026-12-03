@@ -28,5 +28,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Adalbertus Ranconis de Ericinio",
+    "category": "Forgotten Scholars",
+    "description": "Czech theologist (1320–1388)",
+    "period_year": 1320,
+    "period": {
+      "start": 1320,
+      "end": 1388,
+      "display": "1320–1388",
+      "century": "14th century"
+    },
+    "summary": "Adalbertus Ranconis de Ericinio (Czech: Vojtěch Raňkův z Ježova) (c. 1320, Malý Ježov – 15 August 1388, Prague) was a Czech theologian and philosopher. In 1355 he was appointed a rector of the University of Paris. He wrote the Tractatus de communione, a treatise on confession and the offering of the eucharist by laymen. He is also known for introducing the ideas of John Wycliff to Bohemia. In 1378, at the funeral of Charles IV, Holy Roman Emperor, Albertus Ranconis declared the emperor pater patriae of the Kingdom of Bohemia.",
+    "curiosity_index": 60,
+    "obscurity_index": 67,
+    "metrics": {
+      "pageviews_30_days": 33,
+      "pageview_period": {
+        "start": "2026-11-03",
+        "end": "2026-12-02"
+      },
+      "wikipedia_languages": 6,
+      "incoming_links_capped_at_500": 9
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Adalbertus_Ranconis_de_Ericinio",
+    "wikidata_id": "Q328395",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/VojtechRankuv_vitraz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
