@@ -58,5 +58,35 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/VojtechRankuv_vitraz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Adele Brice",
+    "category": "Esoteric History",
+    "description": "Belgian-born American Third order Franciscan nun and Marian visionary",
+    "period_year": 1831,
+    "period": {
+      "start": 1831,
+      "end": 1896,
+      "display": "1831–1896",
+      "century": "19th century"
+    },
+    "summary": "Adele Brice, T.O.S.F. (January 30, 1831 – July 5, 1896) was a Belgian-born American Catholic laywoman and Marian visionary who reported a series of visions of the Blessed Virgin Mary in 1859 in what is now Champion, Wisconsin, then a rural Belgian Catholic settlement. Following these reported apparitions, Brice established a small chapel and school at the site. In 2010, the Roman Catholic Diocese of Green Bay formally declared the apparitions “worthy of belief”, making it the first Marian apparition site in the United States to receive such approval from the Catholic Church. The chapel was raised to the status of a national shrine by the United States Conference of Catholic Bishops in 2016.",
+    "curiosity_index": 87,
+    "obscurity_index": 60,
+    "metrics": {
+      "pageviews_30_days": 785,
+      "pageview_period": {
+        "start": "2026-11-04",
+        "end": "2026-12-03"
+      },
+      "wikipedia_languages": 1,
+      "incoming_links_capped_at_500": 7
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Adele_Brice",
+    "wikidata_id": "Q113736932",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Portrait_of_Sister_Adele_Brice_-_1860.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
