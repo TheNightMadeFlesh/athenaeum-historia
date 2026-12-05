@@ -88,5 +88,35 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Portrait_of_Sister_Adele_Brice_-_1860.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Bessarion of Egypt",
+    "category": "Unusual Lives",
+    "description": "Egyptian monk",
+    "period_year": 301,
+    "period": {
+      "start": 301,
+      "end": 500,
+      "display": "301–500",
+      "century": "4th century–5th century"
+    },
+    "summary": "Bessarion of Egypt, also known as Bessarion of Scetis or Bessarion the Great (4th century – 5th century) was an Egyptian Christian monk who lived around the 4th to 5th century in Egypt, wandering in the Nitrian Desert. As a Desert Father, he is venerated as a saint by the Eastern Orthodox Church, Oriental Orthodox Church, and Roman Catholic Church, the former two commemorate him on 6 June while the latter commemorates him on 17 June.",
+    "curiosity_index": 82,
+    "obscurity_index": 56,
+    "metrics": {
+      "pageviews_30_days": 171,
+      "pageview_period": {
+        "start": "2026-11-05",
+        "end": "2026-12-04"
+      },
+      "wikipedia_languages": 10,
+      "incoming_links_capped_at_500": 14
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Bessarion_of_Egypt",
+    "wikidata_id": "Q830080",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]

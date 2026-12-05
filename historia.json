@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-04",
-  "title": "Adele Brice",
-  "category": "Esoteric History",
-  "description": "Belgian-born American Third order Franciscan nun and Marian visionary",
-  "period_year": 1831,
+  "date": "2026-12-05",
+  "title": "Bessarion of Egypt",
+  "category": "Unusual Lives",
+  "description": "Egyptian monk",
+  "period_year": 301,
   "period": {
-    "start": 1831,
-    "end": 1896,
-    "display": "1831–1896",
-    "century": "19th century"
+    "start": 301,
+    "end": 500,
+    "display": "301–500",
+    "century": "4th century–5th century"
   },
-  "summary": "Adele Brice, T.O.S.F. (January 30, 1831 – July 5, 1896) was a Belgian-born American Catholic laywoman and Marian visionary who reported a series of visions of the Blessed Virgin Mary in 1859 in what is now Champion, Wisconsin, then a rural Belgian Catholic settlement. Following these reported apparitions, Brice established a small chapel and school at the site. In 2010, the Roman Catholic Diocese of Green Bay formally declared the apparitions “worthy of belief”, making it the first Marian apparition site in the United States to receive such approval from the Catholic Church. The chapel was raised to the status of a national shrine by the United States Conference of Catholic Bishops in 2016.",
-  "curiosity_index": 87,
-  "obscurity_index": 60,
+  "summary": "Bessarion of Egypt, also known as Bessarion of Scetis or Bessarion the Great (4th century – 5th century) was an Egyptian Christian monk who lived around the 4th to 5th century in Egypt, wandering in the Nitrian Desert. As a Desert Father, he is venerated as a saint by the Eastern Orthodox Church, Oriental Orthodox Church, and Roman Catholic Church, the former two commemorate him on 6 June while the latter commemorates him on 17 June.",
+  "curiosity_index": 82,
+  "obscurity_index": 56,
   "metrics": {
-    "pageviews_30_days": 785,
+    "pageviews_30_days": 171,
     "pageview_period": {
-      "start": "2026-11-04",
-      "end": "2026-12-03"
+      "start": "2026-11-05",
+      "end": "2026-12-04"
     },
-    "wikipedia_languages": 1,
-    "incoming_links_capped_at_500": 7
+    "wikipedia_languages": 10,
+    "incoming_links_capped_at_500": 14
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Adele_Brice",
-  "wikidata_id": "Q113736932",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Portrait_of_Sister_Adele_Brice_-_1860.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bessarion_of_Egypt",
+  "wikidata_id": "Q830080",
+  "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
