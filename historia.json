@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-06",
-  "title": "David Gregory (physician)",
-  "category": "Macabre & Mysterious",
-  "description": "Scottish physician and inventor",
-  "period_year": 1625,
+  "date": "2026-12-07",
+  "title": "Giuseppa Barbapiccola",
+  "category": "Forgotten Scholars",
+  "description": "Italian writer",
+  "period_year": 1702,
   "period": {
-    "start": 1625,
-    "end": 1720,
-    "display": "1625–1720",
-    "century": "17th century–18th century"
+    "start": 1702,
+    "end": 1740,
+    "display": "1702–1740",
+    "century": "18th century"
   },
-  "summary": "David Gregory (20 December 1625 – 1720) was a Scottish physician and inventor. His surname is sometimes spelt as Gregorie, the original Scottish spelling. He inherited Kinnairdy Castle in 1664. Three of his twenty-nine children became mathematics professors. He is credited with inventing a military cannon that Isaac Newton described as \"being destructive to the human species\". Copies and details of the model no longer exist. Gregory's use of a barometer to predict farming-related weather conditions led him to be accused of witchcraft by Presbyterian ministers from Aberdeen, although he was never convicted.",
-  "curiosity_index": 92,
-  "obscurity_index": 73,
+  "summary": "Giuseppa Eleonora Barbapiccola (1702 – ca 1740) was an Italian natural philosopher, poet and translator. She is best known for her translation of René Descartes' Principles of Philosophy to Italian in 1722. In her preface to her translation of Principles of Philosophy, Barbapiccola claimed that women, in contrast to the belief of her contemporaries, were not intellectually inferior out of nature, but because of their lack of education. Neapolitan scholars credited Barbapiccola as the individual who brought Cartesianism thought to Italy.",
+  "curiosity_index": 60,
+  "obscurity_index": 56,
   "metrics": {
-    "pageviews_30_days": 35,
+    "pageviews_30_days": 111,
     "pageview_period": {
-      "start": "2026-11-06",
-      "end": "2026-12-05"
+      "start": "2026-11-07",
+      "end": "2026-12-06"
     },
-    "wikipedia_languages": 1,
-    "incoming_links_capped_at_500": 10
+    "wikipedia_languages": 17,
+    "incoming_links_capped_at_500": 11
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/David_Gregory_(physician)",
-  "wikidata_id": "Q16840213",
-  "image_url": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Giuseppa_Barbapiccola",
+  "wikidata_id": "Q1992211",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Giuseppa_Eleonora_Barbapiccola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
