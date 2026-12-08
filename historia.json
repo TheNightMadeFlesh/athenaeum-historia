@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-07",
-  "title": "Giuseppa Barbapiccola",
-  "category": "Forgotten Scholars",
-  "description": "Italian writer",
-  "period_year": 1702,
+  "date": "2026-12-08",
+  "title": "Faddan More Psalter",
+  "category": "Lost Places & Artefacts",
+  "description": "early medieval psalter from Ireland",
+  "period_year": 800,
   "period": {
-    "start": 1702,
-    "end": 1740,
-    "display": "1702–1740",
-    "century": "18th century"
+    "start": 800,
+    "end": null,
+    "display": "800",
+    "century": "8th century"
   },
-  "summary": "Giuseppa Eleonora Barbapiccola (1702 – ca 1740) was an Italian natural philosopher, poet and translator. She is best known for her translation of René Descartes' Principles of Philosophy to Italian in 1722. In her preface to her translation of Principles of Philosophy, Barbapiccola claimed that women, in contrast to the belief of her contemporaries, were not intellectually inferior out of nature, but because of their lack of education. Neapolitan scholars credited Barbapiccola as the individual who brought Cartesianism thought to Italy.",
-  "curiosity_index": 60,
+  "summary": "The Faddan More Psalter (Irish: Saltair an Fheadáin Mhóir) (also Irish Bog Psalter or \"Faddan Mor Psalter\") is an early medieval Christian psalter or text of the book of Psalms, discovered in a peat bog in July 2006, in the townland of Faddan More (Irish: Feadán Mór) in north County Tipperary, Ireland. The manuscript was probably written in about 800 CE in one of a number of monasteries in the area. After several years of conservation work, the psalter went on display at the National Museum of Ireland – Archaeology in Kildare Street, Dublin in June 2011. This discovery was hailed by the National Museum of Ireland as one of the most significant Irish archaeological finds in decades.",
+  "curiosity_index": 83,
   "obscurity_index": 56,
   "metrics": {
-    "pageviews_30_days": 111,
+    "pageviews_30_days": 325,
     "pageview_period": {
-      "start": "2026-11-07",
-      "end": "2026-12-06"
+      "start": "2026-11-08",
+      "end": "2026-12-07"
     },
-    "wikipedia_languages": 17,
-    "incoming_links_capped_at_500": 11
+    "wikipedia_languages": 4,
+    "incoming_links_capped_at_500": 21
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Giuseppa_Barbapiccola",
-  "wikidata_id": "Q1992211",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Giuseppa_Eleonora_Barbapiccola.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Faddan_More_Psalter",
+  "wikidata_id": "Q1391800",
+  "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
