@@ -208,5 +208,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Hasan al-Rammah",
+    "category": "Esoteric History",
+    "description": "Syrian chemist and engineer",
+    "period_year": 1200,
+    "period": {
+      "start": 1200,
+      "end": 1295,
+      "display": "1200–1295",
+      "century": "12th century–13th century"
+    },
+    "summary": "Hasan al-Rammah (Arabic: حسن الرماح, died 1295) was a Syrian Arab chemist and engineer during the Mamluk Sultanate who studied gunpowders and explosives, and sketched prototype instruments of warfare, including a rocket-propelled surface weapon designed for water. Al-Rammah described this design as \"an egg which moves itself and burns.\" It was made of two sheet-pans of metal fastened together and filled with naphtha, metal filings, and potassium nitrate. It was intended to move across the surface of the water, propelled by a large rocket and kept on course by a small rudder.",
+    "curiosity_index": 87,
+    "obscurity_index": 47,
+    "metrics": {
+      "pageviews_30_days": 434,
+      "pageview_period": {
+        "start": "2026-11-09",
+        "end": "2026-12-08"
+      },
+      "wikipedia_languages": 11,
+      "incoming_links_capped_at_500": 52
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hasan_al-Rammah",
+    "wikidata_id": "Q3128063",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
