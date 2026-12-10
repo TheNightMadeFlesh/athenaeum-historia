@@ -238,5 +238,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "José Vizinho",
+    "category": "Forgotten Scholars",
+    "description": "15th-century Portuguese court physician and scientist",
+    "period_year": 1450,
+    "period": {
+      "start": 1450,
+      "end": 1550,
+      "display": "1450–1550",
+      "century": "15th century–16th century"
+    },
+    "summary": "José Vizinho, (also known in English as Joseph Vecinho), was a Portuguese Jew, born in the town of Covilhã, court physician and scientist at the end of the fifteenth century. He was a pupil of Abraham Zacuto, with whom he studied mathematics and cosmography, and was regarded as an authority on the subject by King John II of Portugal. He was sent by the king to the Gulf of Guinea in 1483, to measure the altitude of the sun, using an astrolabe improved by Jacob ben Machir. This was one of several voyages that resulted in the production of detailed maps of areas of the eastern Atlantic that had been unknown to Europeans until then.",
+    "curiosity_index": 61,
+    "obscurity_index": 65,
+    "metrics": {
+      "pageviews_30_days": 68,
+      "pageview_period": {
+        "start": "2026-11-10",
+        "end": "2026-12-09"
+      },
+      "wikipedia_languages": 5,
+      "incoming_links_capped_at_500": 7
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Vizinho",
+    "wikidata_id": "Q1526358",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
