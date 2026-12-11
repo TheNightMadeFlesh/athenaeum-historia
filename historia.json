@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-10",
-  "title": "José Vizinho",
-  "category": "Forgotten Scholars",
-  "description": "15th-century Portuguese court physician and scientist",
-  "period_year": 1450,
+  "date": "2026-12-11",
+  "title": "Cassie Chadwick",
+  "category": "Unusual Lives",
+  "description": "con artist (1857–1907)",
+  "period_year": 1857,
   "period": {
-    "start": 1450,
-    "end": 1550,
-    "display": "1450–1550",
-    "century": "15th century–16th century"
+    "start": 1857,
+    "end": 1907,
+    "display": "1857–1907",
+    "century": "19th century–20th century"
   },
-  "summary": "José Vizinho, (also known in English as Joseph Vecinho), was a Portuguese Jew, born in the town of Covilhã, court physician and scientist at the end of the fifteenth century. He was a pupil of Abraham Zacuto, with whom he studied mathematics and cosmography, and was regarded as an authority on the subject by King John II of Portugal. He was sent by the king to the Gulf of Guinea in 1483, to measure the altitude of the sun, using an astrolabe improved by Jacob ben Machir. This was one of several voyages that resulted in the production of detailed maps of areas of the eastern Atlantic that had been unknown to Europeans until then.",
-  "curiosity_index": 61,
-  "obscurity_index": 65,
+  "summary": "Cassie L. Chadwick (10 October 1857 – 10 October 1907) was the most well-known pseudonym used by Canadian con artist Elizabeth Bigley, who defrauded several American banks out of millions of dollars during the late 1800s and early 1900s by claiming to be an illegitimate daughter and heiress of the Scottish-American industrialist Andrew Carnegie. Newspaper accounts of the time described her as one of the greatest con artists in American history. She pulled off the scam in the Gilded Age of American history, during which time women were not allowed to vote or get loans from the banks, leading some historians to refer to her bank heist as one of the greatest in American history.",
+  "curiosity_index": 83,
+  "obscurity_index": 45,
   "metrics": {
-    "pageviews_30_days": 68,
+    "pageviews_30_days": 2650,
     "pageview_period": {
-      "start": "2026-11-10",
-      "end": "2026-12-09"
+      "start": "2026-11-11",
+      "end": "2026-12-10"
     },
-    "wikipedia_languages": 5,
-    "incoming_links_capped_at_500": 7
+    "wikipedia_languages": 6,
+    "incoming_links_capped_at_500": 20
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Vizinho",
-  "wikidata_id": "Q1526358",
-  "image_url": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cassie_Chadwick",
+  "wikidata_id": "Q1048357",
+  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Chadwick-elizabeth-bigley-1904.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }

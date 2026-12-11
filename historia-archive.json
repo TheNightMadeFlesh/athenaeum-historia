@@ -268,5 +268,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Cassie Chadwick",
+    "category": "Unusual Lives",
+    "description": "con artist (1857–1907)",
+    "period_year": 1857,
+    "period": {
+      "start": 1857,
+      "end": 1907,
+      "display": "1857–1907",
+      "century": "19th century–20th century"
+    },
+    "summary": "Cassie L. Chadwick (10 October 1857 – 10 October 1907) was the most well-known pseudonym used by Canadian con artist Elizabeth Bigley, who defrauded several American banks out of millions of dollars during the late 1800s and early 1900s by claiming to be an illegitimate daughter and heiress of the Scottish-American industrialist Andrew Carnegie. Newspaper accounts of the time described her as one of the greatest con artists in American history. She pulled off the scam in the Gilded Age of American history, during which time women were not allowed to vote or get loans from the banks, leading some historians to refer to her bank heist as one of the greatest in American history.",
+    "curiosity_index": 83,
+    "obscurity_index": 45,
+    "metrics": {
+      "pageviews_30_days": 2650,
+      "pageview_period": {
+        "start": "2026-11-11",
+        "end": "2026-12-10"
+      },
+      "wikipedia_languages": 6,
+      "incoming_links_capped_at_500": 20
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cassie_Chadwick",
+    "wikidata_id": "Q1048357",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Chadwick-elizabeth-bigley-1904.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
