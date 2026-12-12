@@ -298,5 +298,35 @@
     "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Chadwick-elizabeth-bigley-1904.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Teresa de Cartagena",
+    "category": "Esoteric History",
+    "description": "Spanish writer",
+    "period_year": 1420,
+    "period": {
+      "start": 1420,
+      "end": 1400,
+      "display": "1420–1400",
+      "century": "15th century–14th century"
+    },
+    "summary": "Teresa de Cartagena (fl. 1425 – 1478) was a writer, mystic and nun in late medieval Castile who is considered to be the first Spanish-language female writer and mystic. She became deaf between 1453 and 1459. Her experience of deafness influenced her two known works Arboleda de los enfermos (Grove of the Infirm) and Admiraçión operum Dey (Wonder at the Works of God). The latter work represents what many critics consider as the first feminist tract written by a Spanish woman. Few documents exist regarding Teresa's life. She was a conversa (a Christian of Jewish lineage).",
+    "curiosity_index": 87,
+    "obscurity_index": 55,
+    "metrics": {
+      "pageviews_30_days": 198,
+      "pageview_period": {
+        "start": "2026-11-12",
+        "end": "2026-12-11"
+      },
+      "wikipedia_languages": 10,
+      "incoming_links_capped_at_500": 13
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Teresa_de_Cartagena",
+    "wikidata_id": "Q2897825",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Teresa-cartagena1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
