@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-12",
-  "title": "Teresa de Cartagena",
-  "category": "Esoteric History",
-  "description": "Spanish writer",
-  "period_year": 1420,
+  "date": "2026-12-13",
+  "title": "Sarcophagus of Seti I",
+  "category": "Lost Places & Artefacts",
+  "description": "13th-century BC Egyptian sarcophagus",
+  "period_year": -1300,
   "period": {
-    "start": 1420,
-    "end": 1400,
-    "display": "1420–1400",
-    "century": "15th century–14th century"
+    "start": -1300,
+    "end": null,
+    "display": "1300 BCE",
+    "century": "13th century BCE"
   },
-  "summary": "Teresa de Cartagena (fl. 1425 – 1478) was a writer, mystic and nun in late medieval Castile who is considered to be the first Spanish-language female writer and mystic. She became deaf between 1453 and 1459. Her experience of deafness influenced her two known works Arboleda de los enfermos (Grove of the Infirm) and Admiraçión operum Dey (Wonder at the Works of God). The latter work represents what many critics consider as the first feminist tract written by a Spanish woman. Few documents exist regarding Teresa's life. She was a conversa (a Christian of Jewish lineage).",
-  "curiosity_index": 87,
-  "obscurity_index": 55,
+  "summary": "The sarcophagus of Seti I is a life-size sarcophagus of the 19th Dynasty pharaoh Seti I that was discovered in 1817 by the Italian explorer Giovanni Belzoni in tomb KV17 in the Valley of the Kings, Egypt. Seti I is believed to have died in 1279 BC and the sarcophagus would have housed his coffin and mummy. It was bought by architect Sir John Soane in 1824 for £2000 (equivalent to £190,000 in 2025) after the British Museum turned it down citing Belzoni's steep price. It is currently displayed in the crypt section, called Sepulchral Chamber, of Sir John Soane's Museum in London.",
+  "curiosity_index": 83,
+  "obscurity_index": 54,
   "metrics": {
-    "pageviews_30_days": 198,
+    "pageviews_30_days": 514,
     "pageview_period": {
-      "start": "2026-11-12",
-      "end": "2026-12-11"
+      "start": "2026-11-13",
+      "end": "2026-12-12"
     },
-    "wikipedia_languages": 10,
-    "incoming_links_capped_at_500": 13
+    "wikipedia_languages": 7,
+    "incoming_links_capped_at_500": 8
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Teresa_de_Cartagena",
-  "wikidata_id": "Q2897825",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Teresa-cartagena1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sarcophagus_of_Seti_I",
+  "wikidata_id": "Q96404992",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_11.jpg/500px-Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
