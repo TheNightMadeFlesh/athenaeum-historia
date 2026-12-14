@@ -358,5 +358,35 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_11.jpg/500px-Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Maria Perpétua",
+    "category": "Macabre & Mysterious",
+    "description": "alleged Brazilian witch",
+    "period_year": 1790,
+    "period": {
+      "start": 1790,
+      "end": 1817,
+      "display": "1790–1817",
+      "century": "18th century–19th century"
+    },
+    "summary": "Maria Perpétua (1790, Portugal – 1817, Ilha de São Sebastião), was an alleged Brazilian witch. She was the central figure in a famous murder case in Brazil. Maria Perpétua was born in Portugal and emigrated to the Portuguese colony of Brazil, where she settled at Ilha de São Sebastião. She came to be infamous for reputed witchcraft and Devil worship. From circa 1812, the parish received complaints about her claimed practice in witchcraft. Among the accusers were captain Domingos, one of the most notable slave traders in the region. In a famous case, Maria Perpétua was accused of having murdered a slave, Joana, by use of magic.",
+    "curiosity_index": 89,
+    "obscurity_index": 71,
+    "metrics": {
+      "pageviews_30_days": 35,
+      "pageview_period": {
+        "start": "2026-11-14",
+        "end": "2026-12-13"
+      },
+      "wikipedia_languages": 5,
+      "incoming_links_capped_at_500": 2
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Maria_Perp%C3%A9tua",
+    "wikidata_id": "Q20048214",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]

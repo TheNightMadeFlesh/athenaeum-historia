@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-13",
-  "title": "Sarcophagus of Seti I",
-  "category": "Lost Places & Artefacts",
-  "description": "13th-century BC Egyptian sarcophagus",
-  "period_year": -1300,
+  "date": "2026-12-14",
+  "title": "Maria Perpétua",
+  "category": "Macabre & Mysterious",
+  "description": "alleged Brazilian witch",
+  "period_year": 1790,
   "period": {
-    "start": -1300,
-    "end": null,
-    "display": "1300 BCE",
-    "century": "13th century BCE"
+    "start": 1790,
+    "end": 1817,
+    "display": "1790–1817",
+    "century": "18th century–19th century"
   },
-  "summary": "The sarcophagus of Seti I is a life-size sarcophagus of the 19th Dynasty pharaoh Seti I that was discovered in 1817 by the Italian explorer Giovanni Belzoni in tomb KV17 in the Valley of the Kings, Egypt. Seti I is believed to have died in 1279 BC and the sarcophagus would have housed his coffin and mummy. It was bought by architect Sir John Soane in 1824 for £2000 (equivalent to £190,000 in 2025) after the British Museum turned it down citing Belzoni's steep price. It is currently displayed in the crypt section, called Sepulchral Chamber, of Sir John Soane's Museum in London.",
-  "curiosity_index": 83,
-  "obscurity_index": 54,
+  "summary": "Maria Perpétua (1790, Portugal – 1817, Ilha de São Sebastião), was an alleged Brazilian witch. She was the central figure in a famous murder case in Brazil. Maria Perpétua was born in Portugal and emigrated to the Portuguese colony of Brazil, where she settled at Ilha de São Sebastião. She came to be infamous for reputed witchcraft and Devil worship. From circa 1812, the parish received complaints about her claimed practice in witchcraft. Among the accusers were captain Domingos, one of the most notable slave traders in the region. In a famous case, Maria Perpétua was accused of having murdered a slave, Joana, by use of magic.",
+  "curiosity_index": 89,
+  "obscurity_index": 71,
   "metrics": {
-    "pageviews_30_days": 514,
+    "pageviews_30_days": 35,
     "pageview_period": {
-      "start": "2026-11-13",
-      "end": "2026-12-12"
+      "start": "2026-11-14",
+      "end": "2026-12-13"
     },
-    "wikipedia_languages": 7,
-    "incoming_links_capped_at_500": 8
+    "wikipedia_languages": 5,
+    "incoming_links_capped_at_500": 2
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Sarcophagus_of_Seti_I",
-  "wikidata_id": "Q96404992",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_11.jpg/500px-Sir_John_Soane%27s_Museum%2C_Lincoln%27s_Inn_Fields%2C_London_11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maria_Perp%C3%A9tua",
+  "wikidata_id": "Q20048214",
+  "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
