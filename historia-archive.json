@@ -418,5 +418,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Agnes Blannbekin",
+    "category": "Esoteric History",
+    "description": "Austrian Beguine and Christian mystic",
+    "period_year": 1250,
+    "period": {
+      "start": 1250,
+      "end": 1315,
+      "display": "1250–1315",
+      "century": "13th century–14th century"
+    },
+    "summary": "Agnes Blannbekin (; c. 1244 – 10 March 1315) was an Austrian Beguine and Christian mystic. She was also referred to as Saint Agnes Blannbekin or the Venerable Agnes Blannbekin, though never beatified or canonized by the Roman Catholic Church. Her revelations were compiled by an anonymous confessor before being transcribed by the monk Ermenrich and later published in 1731 as Venerabilis Agnetis Blannbekin. The copies were confiscated by the Society of Jesus, and only two manuscripts survived. One was destroyed in a fire at the Strasbourg library in 1870. The surviving manuscript, currently owned by a Cistercian convent in Zwettl, Austria, was not released until the 20th century.",
+    "curiosity_index": 87,
+    "obscurity_index": 56,
+    "metrics": {
+      "pageviews_30_days": 352,
+      "pageview_period": {
+        "start": "2026-11-16",
+        "end": "2026-12-15"
+      },
+      "wikipedia_languages": 4,
+      "incoming_links_capped_at_500": 18
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Agnes_Blannbekin",
+    "wikidata_id": "Q87891",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Agnes_Blannbekin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
