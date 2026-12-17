@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-16",
-  "title": "Agnes Blannbekin",
-  "category": "Esoteric History",
-  "description": "Austrian Beguine and Christian mystic",
-  "period_year": 1250,
+  "date": "2026-12-17",
+  "title": "Anastasia the Patrician",
+  "category": "Unusual Lives",
+  "description": "Byzantine courtier; the wife of a consul and a lady-in-waiting to the Byzantine empress Theodora; Christian saint",
+  "period_year": 501,
   "period": {
-    "start": 1250,
-    "end": 1315,
-    "display": "1250–1315",
-    "century": "13th century–14th century"
+    "start": 501,
+    "end": 576,
+    "display": "501–576",
+    "century": "6th century"
   },
-  "summary": "Agnes Blannbekin (; c. 1244 – 10 March 1315) was an Austrian Beguine and Christian mystic. She was also referred to as Saint Agnes Blannbekin or the Venerable Agnes Blannbekin, though never beatified or canonized by the Roman Catholic Church. Her revelations were compiled by an anonymous confessor before being transcribed by the monk Ermenrich and later published in 1731 as Venerabilis Agnetis Blannbekin. The copies were confiscated by the Society of Jesus, and only two manuscripts survived. One was destroyed in a fire at the Strasbourg library in 1870. The surviving manuscript, currently owned by a Cistercian convent in Zwettl, Austria, was not released until the 20th century.",
-  "curiosity_index": 87,
-  "obscurity_index": 56,
+  "summary": "Saint Anastasia the Patrician (Latin: Anastasia Patricia, Greek: Άναστασία Πατρικία, romanized: Anastasía Patrikía; fl. 576) was a Byzantine courtier and later saint. She was a lady-in-waiting to the Byzantine empress Theodora. Justinian I, Theodora's husband, may have pursued her, as Theodora grew jealous of her. Anastasia, to avoid any trouble, left for Alexandria in Egypt. She arrived at a place called Pempton, near Alexandria, where she founded a monastery which would later be named after her. She lived with monastic discipline and wove cloth to support herself.",
+  "curiosity_index": 82,
+  "obscurity_index": 50,
   "metrics": {
-    "pageviews_30_days": 352,
+    "pageviews_30_days": 286,
     "pageview_period": {
-      "start": "2026-11-16",
-      "end": "2026-12-15"
+      "start": "2026-11-17",
+      "end": "2026-12-16"
     },
-    "wikipedia_languages": 4,
-    "incoming_links_capped_at_500": 18
+    "wikipedia_languages": 19,
+    "incoming_links_capped_at_500": 17
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Agnes_Blannbekin",
-  "wikidata_id": "Q87891",
-  "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Agnes_Blannbekin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anastasia_the_Patrician",
+  "wikidata_id": "Q1291868",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Theodora_mosaik_ravenna.jpg/500px-Theodora_mosaik_ravenna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
