@@ -478,5 +478,35 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Theodora_mosaik_ravenna.jpg/500px-Theodora_mosaik_ravenna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Phyo, Prince of Mekkhaya",
+    "category": "Forgotten Scholars",
+    "description": "first prince of Mekkhaya",
+    "period_year": 1791,
+    "period": {
+      "start": 1791,
+      "end": 1848,
+      "display": "1791–1848",
+      "century": "18th century–19th century"
+    },
+    "summary": "Maha Thiri Thu Dhammayaza (Burmese: မဟာသီရိသုဓမ္မရာဇာ, Pali: Mahāsīrisudhammarāja; born Phyo; c. 1791 – 1848), commonly known as the Prince of Mekkhaya (also spelt Mekkhara Prince) and Prince of Malun, was a Burmese royal prince and scholar during the Konbaung dynasty who is known as the first compiler of an English–Myanmar dictionary. He was the first and only member of the Asiatic Society of Bengal from the Burmese royal family and was nicknamed the \"philosopher-prince\" by English officers for his knowledge of literature and science. Prince Phyo was called 'the first Prince of Mekkhaya' by historians, not to be confused with the second Prince of Mekkhaya, the Governor-general of Taungdwingyi Province who was born half a century later.",
+    "curiosity_index": 58,
+    "obscurity_index": 79,
+    "metrics": {
+      "pageviews_30_days": 18,
+      "pageview_period": {
+        "start": "2026-11-18",
+        "end": "2026-12-17"
+      },
+      "wikipedia_languages": 2,
+      "incoming_links_capped_at_500": 1
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phyo,_Prince_of_Mekkhaya",
+    "wikidata_id": "Q13071076",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]

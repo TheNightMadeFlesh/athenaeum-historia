@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-17",
-  "title": "Anastasia the Patrician",
-  "category": "Unusual Lives",
-  "description": "Byzantine courtier; the wife of a consul and a lady-in-waiting to the Byzantine empress Theodora; Christian saint",
-  "period_year": 501,
+  "date": "2026-12-18",
+  "title": "Phyo, Prince of Mekkhaya",
+  "category": "Forgotten Scholars",
+  "description": "first prince of Mekkhaya",
+  "period_year": 1791,
   "period": {
-    "start": 501,
-    "end": 576,
-    "display": "501–576",
-    "century": "6th century"
+    "start": 1791,
+    "end": 1848,
+    "display": "1791–1848",
+    "century": "18th century–19th century"
   },
-  "summary": "Saint Anastasia the Patrician (Latin: Anastasia Patricia, Greek: Άναστασία Πατρικία, romanized: Anastasía Patrikía; fl. 576) was a Byzantine courtier and later saint. She was a lady-in-waiting to the Byzantine empress Theodora. Justinian I, Theodora's husband, may have pursued her, as Theodora grew jealous of her. Anastasia, to avoid any trouble, left for Alexandria in Egypt. She arrived at a place called Pempton, near Alexandria, where she founded a monastery which would later be named after her. She lived with monastic discipline and wove cloth to support herself.",
-  "curiosity_index": 82,
-  "obscurity_index": 50,
+  "summary": "Maha Thiri Thu Dhammayaza (Burmese: မဟာသီရိသုဓမ္မရာဇာ, Pali: Mahāsīrisudhammarāja; born Phyo; c. 1791 – 1848), commonly known as the Prince of Mekkhaya (also spelt Mekkhara Prince) and Prince of Malun, was a Burmese royal prince and scholar during the Konbaung dynasty who is known as the first compiler of an English–Myanmar dictionary. He was the first and only member of the Asiatic Society of Bengal from the Burmese royal family and was nicknamed the \"philosopher-prince\" by English officers for his knowledge of literature and science. Prince Phyo was called 'the first Prince of Mekkhaya' by historians, not to be confused with the second Prince of Mekkhaya, the Governor-general of Taungdwingyi Province who was born half a century later.",
+  "curiosity_index": 58,
+  "obscurity_index": 79,
   "metrics": {
-    "pageviews_30_days": 286,
+    "pageviews_30_days": 18,
     "pageview_period": {
-      "start": "2026-11-17",
-      "end": "2026-12-16"
+      "start": "2026-11-18",
+      "end": "2026-12-17"
     },
-    "wikipedia_languages": 19,
-    "incoming_links_capped_at_500": 17
+    "wikipedia_languages": 2,
+    "incoming_links_capped_at_500": 1
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Anastasia_the_Patrician",
-  "wikidata_id": "Q1291868",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Theodora_mosaik_ravenna.jpg/500px-Theodora_mosaik_ravenna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Phyo,_Prince_of_Mekkhaya",
+  "wikidata_id": "Q13071076",
+  "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
