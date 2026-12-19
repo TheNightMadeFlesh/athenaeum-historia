@@ -508,5 +508,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Plankton Expedition",
+    "category": "Unexpected Discoveries",
+    "description": "German marine research expedition (1889)",
+    "period_year": 1889,
+    "period": {
+      "start": 1889,
+      "end": null,
+      "display": "1889",
+      "century": "19th century"
+    },
+    "summary": "Launched in 1889, the Plankton Expedition was the first scientific effort to systematically study marine plankton—small, drifting aquatic organisms. Just as the earlier Challenger Expedition is considered to be the founding expedition of oceanography, the Plankton Expedition played a seminal role in establishing the quantitative and systematic study of plankton in the ocean.",
+    "curiosity_index": 61,
+    "obscurity_index": 81,
+    "metrics": {
+      "pageviews_30_days": 12,
+      "pageview_period": {
+        "start": "2026-11-19",
+        "end": "2026-12-18"
+      },
+      "wikipedia_languages": 2,
+      "incoming_links_capped_at_500": 1
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Plankton_Expedition",
+    "wikidata_id": "Q1383393",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Vessel_National_2.png/500px-Vessel_National_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
