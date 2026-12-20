@@ -538,5 +538,35 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Vessel_National_2.png/500px-Vessel_National_2.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Ibn Inabah",
+    "category": "Forgotten Scholars",
+    "description": "shiite historian and genealogist",
+    "period_year": 1347,
+    "period": {
+      "start": 1347,
+      "end": 1424,
+      "display": "1347–1424",
+      "century": "14th century–15th century"
+    },
+    "summary": "Sayyid Jamal al-Din Ahmad ibn Ali ibn Hussein ibn Muhanna al-Hassani al-Husseini (Arabic: سید جمال‌ الدین‌ أحمد بن‌ علي بن‌ حسین‌ بن مهنا الحسني الحسيني) (born 748 AH, 1347 AD/CE - died 828 AH, 1425 AD/CE), commonly known as Ibn Inabah (Arabic: اِبْن‌ِ عِنَبه‌) was a Shiite historian and genealogist. He is from the clan of Alawi Sayyids and his genealogy is related to Hasan ibn Ali through his father and to Husayn ibn Ali through his mother. He was called Ibn Inabah because \"Inabah Asghar\" (Arabic: عنبه أصغر) was in his lineage. Although his affiliations has been disputed, some claim that he was a Zaydi while others claim he was a Twelver.",
+    "curiosity_index": 61,
+    "obscurity_index": 62,
+    "metrics": {
+      "pageviews_30_days": 91,
+      "pageview_period": {
+        "start": "2026-11-20",
+        "end": "2026-12-19"
+      },
+      "wikipedia_languages": 4,
+      "incoming_links_capped_at_500": 19
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ibn_Inabah",
+    "wikidata_id": "Q40378873",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
