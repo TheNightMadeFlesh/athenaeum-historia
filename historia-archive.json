@@ -568,5 +568,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Balthasar Walther",
+    "category": "Esoteric History",
+    "description": "German poet, doctor, and mystic",
+    "period_year": 1558,
+    "period": {
+      "start": 1558,
+      "end": 1631,
+      "display": "1558–1631",
+      "century": "16th century–17th century"
+    },
+    "summary": "Balthasar Walther (1558 – c. 1631) was a Silesian physician and Christian Kabbalist of German ethnicity. Born in Liegnitz in modern Poland, Walther was a significant influence on the thought of the German theosopher Jakob Böhme. As an itinerant Paracelsian enthusiast, Walther was active throughout the Holy Roman Empire, in Poland, Transylvania and elsewhere. He died in Paris sometime before December 1631.",
+    "curiosity_index": 85,
+    "obscurity_index": 66,
+    "metrics": {
+      "pageviews_30_days": 78,
+      "pageview_period": {
+        "start": "2026-11-21",
+        "end": "2026-12-20"
+      },
+      "wikipedia_languages": 3,
+      "incoming_links_capped_at_500": 9
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Balthasar_Walther",
+    "wikidata_id": "Q44875",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
