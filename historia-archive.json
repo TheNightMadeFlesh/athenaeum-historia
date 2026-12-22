@@ -598,5 +598,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Luelen Bernart",
+    "category": "Forgotten Scholars",
+    "description": "Micronesian historian",
+    "period_year": 1866,
+    "period": {
+      "start": 1866,
+      "end": 1946,
+      "display": "1866–1946",
+      "century": "19th century–20th century"
+    },
+    "summary": "Luelen Bernart (Pohnpei 1866-1946) was the first Micronesian to write a book and Pohnpei's first historian. He is the author of The Book of Luelen. The book traces the history of Pohnpei from before the first European contact, including local myths, legends, and botanical lore.",
+    "curiosity_index": 58,
+    "obscurity_index": 75,
+    "metrics": {
+      "pageviews_30_days": 34,
+      "pageview_period": {
+        "start": "2026-11-22",
+        "end": "2026-12-21"
+      },
+      "wikipedia_languages": 2,
+      "incoming_links_capped_at_500": 2
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Luelen_Bernart",
+    "wikidata_id": "Q15997303",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]

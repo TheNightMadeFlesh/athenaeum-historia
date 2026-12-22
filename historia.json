@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-21",
-  "title": "Balthasar Walther",
-  "category": "Esoteric History",
-  "description": "German poet, doctor, and mystic",
-  "period_year": 1558,
+  "date": "2026-12-22",
+  "title": "Luelen Bernart",
+  "category": "Forgotten Scholars",
+  "description": "Micronesian historian",
+  "period_year": 1866,
   "period": {
-    "start": 1558,
-    "end": 1631,
-    "display": "1558–1631",
-    "century": "16th century–17th century"
+    "start": 1866,
+    "end": 1946,
+    "display": "1866–1946",
+    "century": "19th century–20th century"
   },
-  "summary": "Balthasar Walther (1558 – c. 1631) was a Silesian physician and Christian Kabbalist of German ethnicity. Born in Liegnitz in modern Poland, Walther was a significant influence on the thought of the German theosopher Jakob Böhme. As an itinerant Paracelsian enthusiast, Walther was active throughout the Holy Roman Empire, in Poland, Transylvania and elsewhere. He died in Paris sometime before December 1631.",
-  "curiosity_index": 85,
-  "obscurity_index": 66,
+  "summary": "Luelen Bernart (Pohnpei 1866-1946) was the first Micronesian to write a book and Pohnpei's first historian. He is the author of The Book of Luelen. The book traces the history of Pohnpei from before the first European contact, including local myths, legends, and botanical lore.",
+  "curiosity_index": 58,
+  "obscurity_index": 75,
   "metrics": {
-    "pageviews_30_days": 78,
+    "pageviews_30_days": 34,
     "pageview_period": {
-      "start": "2026-11-21",
-      "end": "2026-12-20"
+      "start": "2026-11-22",
+      "end": "2026-12-21"
     },
-    "wikipedia_languages": 3,
-    "incoming_links_capped_at_500": 9
+    "wikipedia_languages": 2,
+    "incoming_links_capped_at_500": 2
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Balthasar_Walther",
-  "wikidata_id": "Q44875",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Luelen_Bernart",
+  "wikidata_id": "Q15997303",
   "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
