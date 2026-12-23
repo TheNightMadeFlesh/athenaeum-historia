@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-22",
-  "title": "Luelen Bernart",
-  "category": "Forgotten Scholars",
-  "description": "Micronesian historian",
-  "period_year": 1866,
+  "date": "2026-12-23",
+  "title": "Gualterus Arsenius",
+  "category": "Unexpected Discoveries",
+  "description": "Flemish scientific instrument maker (1530–1580)",
+  "period_year": 1530,
   "period": {
-    "start": 1866,
-    "end": 1946,
-    "display": "1866–1946",
-    "century": "19th century–20th century"
+    "start": 1530,
+    "end": 1580,
+    "display": "1530–1580",
+    "century": "16th century"
   },
-  "summary": "Luelen Bernart (Pohnpei 1866-1946) was the first Micronesian to write a book and Pohnpei's first historian. He is the author of The Book of Luelen. The book traces the history of Pohnpei from before the first European contact, including local myths, legends, and botanical lore.",
-  "curiosity_index": 58,
-  "obscurity_index": 75,
+  "summary": "Gualterus Arsenius (c. 1530 – c. 1580), also known as Gualterius Arsenius, Gautier Arsens, and Walter Arsenius, was a Flemish scientific instrument maker. He was the nephew of the mathematician and cosmographer Gemma Frisius (1508–1555), and he worked in Louvain from 1555 to about 1570 (his presence there is still documented in 1579). The most prominent member of a family of scientific instrument makers, Arsenius produced exquisitely crafted and highly accurate devices such as armillary spheres, astrolabes, astronomical annuli (rings) and sundials, whose designs reveal the influence of his uncle and Gerard Mercator (1512–1594).",
+  "curiosity_index": 64,
+  "obscurity_index": 73,
   "metrics": {
-    "pageviews_30_days": 34,
+    "pageviews_30_days": 31,
     "pageview_period": {
-      "start": "2026-11-22",
-      "end": "2026-12-21"
+      "start": "2026-11-23",
+      "end": "2026-12-22"
     },
-    "wikipedia_languages": 2,
+    "wikipedia_languages": 4,
     "incoming_links_capped_at_500": 2
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Luelen_Bernart",
-  "wikidata_id": "Q15997303",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gualterus_Arsenius",
+  "wikidata_id": "Q1995355",
   "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
