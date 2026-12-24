@@ -658,5 +658,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "George Hamilton-Browne",
+    "category": "Unusual Lives",
+    "description": "British soldier, military leader, writer and impostor (1851-1916)",
+    "period_year": 1851,
+    "period": {
+      "start": 1851,
+      "end": 1916,
+      "display": "1851–1916",
+      "century": "19th century–20th century"
+    },
+    "summary": "George Hamilton-Browne (22 December 1844 – 21 January 1916) was a British irregular soldier, adventurer, writer and impostor. He was on a reconnaissance on 22 January 1879, and was not present at the Battle of Isandlwana in the Zulu War of 1879. He wrote three books about his experiences, some details of which have been claimed to be of dubious authenticity.",
+    "curiosity_index": 81,
+    "obscurity_index": 56,
+    "metrics": {
+      "pageviews_30_days": 889,
+      "pageview_period": {
+        "start": "2026-11-24",
+        "end": "2026-12-23"
+      },
+      "wikipedia_languages": 3,
+      "incoming_links_capped_at_500": 7
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/George_Hamilton-Browne",
+    "wikidata_id": "Q5540173",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
