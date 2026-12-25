@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-24",
-  "title": "George Hamilton-Browne",
-  "category": "Unusual Lives",
-  "description": "British soldier, military leader, writer and impostor (1851-1916)",
-  "period_year": 1851,
+  "date": "2026-12-25",
+  "title": "Daniel Vuil",
+  "category": "Macabre & Mysterious",
+  "description": "17th-century miller and witchcraft suspect executed in New France",
+  "period_year": 1661,
   "period": {
-    "start": 1851,
-    "end": 1916,
-    "display": "1851–1916",
-    "century": "19th century–20th century"
+    "start": 1661,
+    "end": 1661,
+    "display": "1661",
+    "century": "17th century"
   },
-  "summary": "George Hamilton-Browne (22 December 1844 – 21 January 1916) was a British irregular soldier, adventurer, writer and impostor. He was on a reconnaissance on 22 January 1879, and was not present at the Battle of Isandlwana in the Zulu War of 1879. He wrote three books about his experiences, some details of which have been claimed to be of dubious authenticity.",
-  "curiosity_index": 81,
-  "obscurity_index": 56,
+  "summary": "Daniel Vuil (also recorded as Vuril, Voil, or Wril; d. October 7, 1661) was a miller who lived in New France during the 17th century until his execution in 1661. Extant records provide that Vuil was suspected of being a witch, leading some historians to identify him as the only witch to be sentenced to death in New France. However, he was most likely officially executed for illicitly trading alcohol.",
+  "curiosity_index": 90,
+  "obscurity_index": 72,
   "metrics": {
-    "pageviews_30_days": 889,
+    "pageviews_30_days": 73,
     "pageview_period": {
-      "start": "2026-11-24",
-      "end": "2026-12-23"
+      "start": "2026-11-25",
+      "end": "2026-12-24"
     },
-    "wikipedia_languages": 3,
-    "incoming_links_capped_at_500": 7
+    "wikipedia_languages": 1,
+    "incoming_links_capped_at_500": 4
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/George_Hamilton-Browne",
-  "wikidata_id": "Q5540173",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Daniel_Vuil",
+  "wikidata_id": "Q141450275",
   "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"

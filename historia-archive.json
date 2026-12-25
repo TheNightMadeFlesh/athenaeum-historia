@@ -688,5 +688,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Daniel Vuil",
+    "category": "Macabre & Mysterious",
+    "description": "17th-century miller and witchcraft suspect executed in New France",
+    "period_year": 1661,
+    "period": {
+      "start": 1661,
+      "end": 1661,
+      "display": "1661",
+      "century": "17th century"
+    },
+    "summary": "Daniel Vuil (also recorded as Vuril, Voil, or Wril; d. October 7, 1661) was a miller who lived in New France during the 17th century until his execution in 1661. Extant records provide that Vuil was suspected of being a witch, leading some historians to identify him as the only witch to be sentenced to death in New France. However, he was most likely officially executed for illicitly trading alcohol.",
+    "curiosity_index": 90,
+    "obscurity_index": 72,
+    "metrics": {
+      "pageviews_30_days": 73,
+      "pageview_period": {
+        "start": "2026-11-25",
+        "end": "2026-12-24"
+      },
+      "wikipedia_languages": 1,
+      "incoming_links_capped_at_500": 4
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Daniel_Vuil",
+    "wikidata_id": "Q141450275",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
