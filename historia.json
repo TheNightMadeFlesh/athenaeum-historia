@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-25",
-  "title": "Daniel Vuil",
-  "category": "Macabre & Mysterious",
-  "description": "17th-century miller and witchcraft suspect executed in New France",
-  "period_year": 1661,
+  "date": "2026-12-26",
+  "title": "Jeremiah of Wallachia",
+  "category": "Esoteric History",
+  "description": "Italian Capuchin friar (1556-1625)",
+  "period_year": 1556,
   "period": {
-    "start": 1661,
-    "end": 1661,
-    "display": "1661",
-    "century": "17th century"
+    "start": 1556,
+    "end": 1625,
+    "display": "1556–1625",
+    "century": "16th century–17th century"
   },
-  "summary": "Daniel Vuil (also recorded as Vuril, Voil, or Wril; d. October 7, 1661) was a miller who lived in New France during the 17th century until his execution in 1661. Extant records provide that Vuil was suspected of being a witch, leading some historians to identify him as the only witch to be sentenced to death in New France. However, he was most likely officially executed for illicitly trading alcohol.",
-  "curiosity_index": 90,
-  "obscurity_index": 72,
+  "summary": "Jeremiah of Wallachia (born 29 June 1556 - 26 February 1625) was a Romanian-born Capuchin lay brother who spent his entire adult life serving as an infirmarian of the Order in Italy. He was beatified by Pope John Paul II on 30 October 1983, the first of his nation to be so honored. Born Ion Costist or Ioan (John) Costişte, he emigrated to Naples during his adolescence. Also known as Geremia from Wallachia, he became noted for his careful attention to the merciful works and to the care of the poor. His vision of the Blessed Mother resulted in one of the best known images created of him.",
+  "curiosity_index": 87,
+  "obscurity_index": 61,
   "metrics": {
-    "pageviews_30_days": 73,
+    "pageviews_30_days": 55,
     "pageview_period": {
-      "start": "2026-11-25",
-      "end": "2026-12-24"
+      "start": "2026-11-26",
+      "end": "2026-12-25"
     },
-    "wikipedia_languages": 1,
-    "incoming_links_capped_at_500": 4
+    "wikipedia_languages": 9,
+    "incoming_links_capped_at_500": 14
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Daniel_Vuil",
-  "wikidata_id": "Q141450275",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jeremiah_of_Wallachia",
+  "wikidata_id": "Q6181021",
   "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
