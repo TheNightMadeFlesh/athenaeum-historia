@@ -778,5 +778,35 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Coat_of_arms_of_the_former_Paris_faculty_of_medecine.svg/500px-Coat_of_arms_of_the_former_Paris_faculty_of_medecine.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Ludwig Lavater",
+    "category": "Esoteric History",
+    "description": "Swiss theologian (1527-1586)",
+    "period_year": 1527,
+    "period": {
+      "start": 1527,
+      "end": 1586,
+      "display": "1527–1586",
+      "century": "16th century"
+    },
+    "summary": "Ludwig (Lewes) Lavater (4 March 1527; Kyburg (castle) – 5 July 1586 in Zürich) also known as Lewes Lauaterus of Tigurine, was a Swiss Reformed theologian working in the circle of his father-in-law, Heinrich Bullinger. He was the chief pastor of the Calvinist Church of Zürich. He served as Archdeacon at the Grossmünster in Zurich and briefly Antistes of the Zurich church as the successor of Rudolf Gwalther. Lavater was a prolific author, composing homilies, commentaries, a survey of the liturgical practices of the Zurich church, a history of the Lord's Supper controversy, as well as biographies of Bullinger and Konrad Pellikan.",
+    "curiosity_index": 87,
+    "obscurity_index": 59,
+    "metrics": {
+      "pageviews_30_days": 110,
+      "pageview_period": {
+        "start": "2026-11-28",
+        "end": "2026-12-27"
+      },
+      "wikipedia_languages": 8,
+      "incoming_links_capped_at_500": 15
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ludwig_Lavater",
+    "wikidata_id": "Q120784",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ludwig_Lavater_%2812158212%29.jpg/500px-Ludwig_Lavater_%2812158212%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]

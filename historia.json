@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-27",
-  "title": "University of Paris Faculty of Medicine",
-  "category": "Strange Inventions",
-  "description": "French medical school (1808–1970)",
-  "period_year": 1774,
+  "date": "2026-12-28",
+  "title": "Ludwig Lavater",
+  "category": "Esoteric History",
+  "description": "Swiss theologian (1527-1586)",
+  "period_year": 1527,
   "period": {
-    "start": 1774,
-    "end": 1970,
-    "display": "1774–1970",
-    "century": "18th century–20th century"
+    "start": 1527,
+    "end": 1586,
+    "display": "1527–1586",
+    "century": "16th century"
   },
-  "summary": "The Faculty of Medicine of Paris has been a part of the University of Paris since 1794, having its origins in the ancient Faculty of Medicine of Paris founded around 1200. When it was refounded in 1808, it moved into the buildings of the former Royal Academy of Surgery at 12 rue de l'École-de-Médecine, later renamed as the École de Médecine buildings, and into the former Cordeliers convent at 15 rue de l'École-de-Médecine, in the Latin Quarter campus of Paris. It was split into several different faculties in 1971.",
-  "curiosity_index": 77,
-  "obscurity_index": 56,
+  "summary": "Ludwig (Lewes) Lavater (4 March 1527; Kyburg (castle) – 5 July 1586 in Zürich) also known as Lewes Lauaterus of Tigurine, was a Swiss Reformed theologian working in the circle of his father-in-law, Heinrich Bullinger. He was the chief pastor of the Calvinist Church of Zürich. He served as Archdeacon at the Grossmünster in Zurich and briefly Antistes of the Zurich church as the successor of Rudolf Gwalther. Lavater was a prolific author, composing homilies, commentaries, a survey of the liturgical practices of the Zurich church, a history of the Lord's Supper controversy, as well as biographies of Bullinger and Konrad Pellikan.",
+  "curiosity_index": 87,
+  "obscurity_index": 59,
   "metrics": {
-    "pageviews_30_days": 187,
+    "pageviews_30_days": 110,
     "pageview_period": {
-      "start": "2026-11-27",
-      "end": "2026-12-26"
+      "start": "2026-11-28",
+      "end": "2026-12-27"
     },
-    "wikipedia_languages": 5,
-    "incoming_links_capped_at_500": 33
+    "wikipedia_languages": 8,
+    "incoming_links_capped_at_500": 15
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/University_of_Paris_Faculty_of_Medicine",
-  "wikidata_id": "Q3064277",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Coat_of_arms_of_the_former_Paris_faculty_of_medecine.svg/500px-Coat_of_arms_of_the_former_Paris_faculty_of_medecine.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ludwig_Lavater",
+  "wikidata_id": "Q120784",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ludwig_Lavater_%2812158212%29.jpg/500px-Ludwig_Lavater_%2812158212%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }
