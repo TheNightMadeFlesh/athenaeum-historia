@@ -808,5 +808,35 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ludwig_Lavater_%2812158212%29.jpg/500px-Ludwig_Lavater_%2812158212%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Constantine of Kostenets",
+    "category": "Forgotten Scholars",
+    "description": "Bulgarian writer",
+    "period_year": 1380,
+    "period": {
+      "start": 1380,
+      "end": 1431,
+      "display": "1380–1431",
+      "century": "14th century–15th century"
+    },
+    "summary": "Constantine of Kostenets (Bulgarian: Константин Костенечки, romanized: Konstantin Kostenechki; c. 1380 – after 1431), also known as Constantine the Philosopher (Serbian: Константин Филозоф / Konstantin Filozof), was a medieval Bulgarian writer and chronicler, who spent most of his life in the Serbian Despotate. He is best known for his biography of Serbian despot Stefan Lazarević, which George Ostrogorsky described as \"the most important historical work of old Serbian literature\", and for writing the first Serbian philological study, Skazanije o pismeneh (A History on the Letters). He followed the writing style of the Old Serbian \"vita\", first popularized in the Serbian scriptoria of the 12th century.",
+    "curiosity_index": 61,
+    "obscurity_index": 49,
+    "metrics": {
+      "pageviews_30_days": 126,
+      "pageview_period": {
+        "start": "2026-11-29",
+        "end": "2026-12-28"
+      },
+      "wikipedia_languages": 14,
+      "incoming_links_capped_at_500": 105
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Constantine_of_Kostenets",
+    "wikidata_id": "Q1782745",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
