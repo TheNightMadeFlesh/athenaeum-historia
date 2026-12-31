@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-30",
-  "title": "Rose and Ottilie Sutro",
-  "category": "Unusual Lives",
-  "description": "American piano duo sisters",
-  "period_year": 1894,
+  "date": "2026-12-31",
+  "title": "Chrestien Le Clercq",
+  "category": "Strange Inventions",
+  "description": "French writing system inventor",
+  "period_year": 1641,
   "period": {
-    "start": 1894,
-    "end": null,
-    "display": "1894",
-    "century": "19th century"
+    "start": 1641,
+    "end": 1700,
+    "display": "1641–1700",
+    "century": "17th century"
   },
-  "summary": "Rose Sutro (15 September 1870 – 11 January 1957) and Ottilie Sutro (4 January 1872 – 12 September 1970) were American sisters who were notable as one of the first recognised duo-piano teams. It has been claimed they were the first such team, but Willi and Louis Thern preceded them by almost 30 years. They were also noted confidence tricksters, repeatedly swindling the German composer Max Bruch by taking advantage of his trusting nature - first, by making and publishing unauthorized changes to his Concerto for Two Pianos and Orchestra in A♭ minor, and second, stealing and absconding with the autograph copy of his Violin Concerto No. 1 in G minor, later selling it in 1949.",
-  "curiosity_index": 80,
-  "obscurity_index": 60,
+  "summary": "Chrestien Le Clercq, O.M.R., (born 1641) was a Recollect Franciscan friar and missionary to the Mi'kmaq on the Gaspé peninsula of Canada in the mid-17th century. He was a chronicler of New France, who wrote two early histories, and translator of a Native American language of that region, adapting an apparently indigenous mnemonic glyph system into a writing system known as Míkmaq hieroglyphic writing.",
+  "curiosity_index": 79,
+  "obscurity_index": 68,
   "metrics": {
-    "pageviews_30_days": 153,
+    "pageviews_30_days": 48,
     "pageview_period": {
-      "start": "2026-11-30",
-      "end": "2026-12-29"
+      "start": "2026-12-01",
+      "end": "2026-12-30"
     },
     "wikipedia_languages": 2,
-    "incoming_links_capped_at_500": 36
+    "incoming_links_capped_at_500": 15
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Rose_and_Ottilie_Sutro",
-  "wikidata_id": "Q7367987",
-  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/RoseOttilieSutro1917.tif/lossless-page1-120px-RoseOttilieSutro1917.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Chrestien_Le_Clercq",
+  "wikidata_id": "Q2967460",
+  "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
 }

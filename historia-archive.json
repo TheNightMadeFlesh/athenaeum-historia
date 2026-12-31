@@ -868,5 +868,35 @@
     "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/RoseOttilieSutro1917.tif/lossless-page1-120px-RoseOttilieSutro1917.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Chrestien Le Clercq",
+    "category": "Strange Inventions",
+    "description": "French writing system inventor",
+    "period_year": 1641,
+    "period": {
+      "start": 1641,
+      "end": 1700,
+      "display": "1641–1700",
+      "century": "17th century"
+    },
+    "summary": "Chrestien Le Clercq, O.M.R., (born 1641) was a Recollect Franciscan friar and missionary to the Mi'kmaq on the Gaspé peninsula of Canada in the mid-17th century. He was a chronicler of New France, who wrote two early histories, and translator of a Native American language of that region, adapting an apparently indigenous mnemonic glyph system into a writing system known as Míkmaq hieroglyphic writing.",
+    "curiosity_index": 79,
+    "obscurity_index": 68,
+    "metrics": {
+      "pageviews_30_days": 48,
+      "pageview_period": {
+        "start": "2026-12-01",
+        "end": "2026-12-30"
+      },
+      "wikipedia_languages": 2,
+      "incoming_links_capped_at_500": 15
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chrestien_Le_Clercq",
+    "wikidata_id": "Q2967460",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
