@@ -898,5 +898,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Leicester Gataker",
+    "category": "Strange Inventions",
+    "description": "Water finder",
+    "period_year": 1874,
+    "period": {
+      "start": 1874,
+      "end": 1942,
+      "display": "1874–1942",
+      "century": "19th century–20th century"
+    },
+    "summary": "Leicester Gataker (1874–1942) was an English professional water diviner, or water finder. At the end of the 19th century very few people had running water and the skills of a dowser were taken seriously. As an example the Sea - Copse - Hill Estate, Whippingham on the Isle of Wight was sold by auction at Ryde on 20 July 1899. The auction particulars at the time contained the following details: \"Mr.",
+    "curiosity_index": 76,
+    "obscurity_index": 79,
+    "metrics": {
+      "pageviews_30_days": 34,
+      "pageview_period": {
+        "start": "2026-12-02",
+        "end": "2026-12-31"
+      },
+      "wikipedia_languages": 1,
+      "incoming_links_capped_at_500": 1
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Leicester_Gataker",
+    "wikidata_id": "Q18207056",
+    "image_url": null,
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]

@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-31",
-  "title": "Chrestien Le Clercq",
+  "date": "2027-01-01",
+  "title": "Leicester Gataker",
   "category": "Strange Inventions",
-  "description": "French writing system inventor",
-  "period_year": 1641,
+  "description": "Water finder",
+  "period_year": 1874,
   "period": {
-    "start": 1641,
-    "end": 1700,
-    "display": "1641–1700",
-    "century": "17th century"
+    "start": 1874,
+    "end": 1942,
+    "display": "1874–1942",
+    "century": "19th century–20th century"
   },
-  "summary": "Chrestien Le Clercq, O.M.R., (born 1641) was a Recollect Franciscan friar and missionary to the Mi'kmaq on the Gaspé peninsula of Canada in the mid-17th century. He was a chronicler of New France, who wrote two early histories, and translator of a Native American language of that region, adapting an apparently indigenous mnemonic glyph system into a writing system known as Míkmaq hieroglyphic writing.",
-  "curiosity_index": 79,
-  "obscurity_index": 68,
+  "summary": "Leicester Gataker (1874–1942) was an English professional water diviner, or water finder. At the end of the 19th century very few people had running water and the skills of a dowser were taken seriously. As an example the Sea - Copse - Hill Estate, Whippingham on the Isle of Wight was sold by auction at Ryde on 20 July 1899. The auction particulars at the time contained the following details: \"Mr.",
+  "curiosity_index": 76,
+  "obscurity_index": 79,
   "metrics": {
-    "pageviews_30_days": 48,
+    "pageviews_30_days": 34,
     "pageview_period": {
-      "start": "2026-12-01",
-      "end": "2026-12-30"
+      "start": "2026-12-02",
+      "end": "2026-12-31"
     },
-    "wikipedia_languages": 2,
-    "incoming_links_capped_at_500": 15
+    "wikipedia_languages": 1,
+    "incoming_links_capped_at_500": 1
   },
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Chrestien_Le_Clercq",
-  "wikidata_id": "Q2967460",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Leicester_Gataker",
+  "wikidata_id": "Q18207056",
   "image_url": null,
   "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
   "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
