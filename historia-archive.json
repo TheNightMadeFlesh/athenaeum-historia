@@ -928,5 +928,35 @@
     "image_url": null,
     "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
     "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Jean Jacques Vioget",
+    "category": "Unusual Lives",
+    "description": "Swiss surveyor (1794-1855)",
+    "period_year": 1794,
+    "period": {
+      "start": 1794,
+      "end": 1855,
+      "display": "1794–1855",
+      "century": "18th century–19th century"
+    },
+    "summary": "Jean Jacques Vioget (1794–1855), known in Spanish as Don Juan Vioget, originally from Switzerland, was a surveyor and sea captain, who came to California in 1837. He made the first survey and map of Yerba Buena (which later was re-named San Francisco) in 1839. He worked for John Sutter and later moved to San Jose. He was also an artist, violinist, and spoke multiple languages.",
+    "curiosity_index": 81,
+    "obscurity_index": 66,
+    "metrics": {
+      "pageviews_30_days": 81,
+      "pageview_period": {
+        "start": "2026-12-03",
+        "end": "2027-01-01"
+      },
+      "wikipedia_languages": 2,
+      "incoming_links_capped_at_500": 12
+    },
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Jean_Jacques_Vioget",
+    "wikidata_id": "Q6170890",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Jean_Jacques_Vioget.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "source_attribution": "Text adapted from Wikipedia contributors; CC BY-SA. See article for attribution and licence.",
+    "source_license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
 ]
